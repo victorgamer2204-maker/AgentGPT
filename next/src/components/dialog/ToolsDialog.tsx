@@ -101,7 +101,7 @@ const SidTool = ({ tool, onChange }: ToolProps) => {
       )}
       </div>
       <Switch
-        value={!sid?.connected ?? false ? false : tool.active}
+        value={sid?.connected ? tool.active : false}
         onChange={() => onChange(tool.name, !tool.active)}
       />
     </div>

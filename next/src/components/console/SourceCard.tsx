@@ -1,9 +1,12 @@
 import SourceLink from "./SourceLink";
 
+// Compile the source link matching regular expression once globally, rather than recreating it
+// on every render of the SourceCard component.
+const SOURCE_LINK_REGEX = /(?=\[(!\[.+?\]\(.+?\)|.+?)]\((https?:\/\/[^\)]+)\))/gi;
+
 const SourceCard = ({ content }: { content: string }) => {
-  const regex = /(?=\[(!\[.+?\]\(.+?\)|.+?)]\((https?:\/\/[^\)]+)\))/gi;
   const linksSet = new Set<string>();
-  const linksMatches = [...content.matchAll(regex)];
+  const linksMatches = [...content.matchAll(SOURCE_LINK_REGEX)];
   linksMatches.forEach((m) => linksSet.add(m[2] as string));
   const linksArray = Array.from(linksSet);
 
