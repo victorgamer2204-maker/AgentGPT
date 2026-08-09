@@ -36,7 +36,7 @@ const Input = (props: InputProps) => {
           className={clsx(
             "delay-50 h-15 w-full resize-none rounded-xl border-2 border-slate-7 bg-slate-1 p-2 text-sm tracking-wider text-slate-12 outline-none transition-all selection:bg-sky-300 placeholder:text-slate-8 hover:border-sky-200 focus:border-sky-400 sm:h-20 md:text-lg",
             props.disabled && "cursor-not-allowed",
-            props.left && "md:rounded-l-none",
+            props.left ? "md:rounded-l-none" : undefined,
             props.small && "text-sm sm:py-[0]"
           )}
           ref={props.inputRef as RefObject<HTMLTextAreaElement>}
@@ -52,7 +52,7 @@ const Input = (props: InputProps) => {
           className={clsx(
             "w-full rounded-xl border-2 border-slate-7 bg-slate-1 p-2 py-1 text-sm tracking-wider text-slate-12 outline-none transition-all duration-200 selection:bg-sky-300 placeholder:text-slate-8 hover:border-sky-200 focus:border-sky-400 sm:py-3 md:text-lg",
             props.disabled && "cursor-not-allowed",
-            props.left && "md:rounded-l-none",
+            props.left ? "md:rounded-l-none" : undefined,
             props.small && "text-sm sm:py-[0]"
           )}
           ref={props.inputRef as RefObject<HTMLInputElement>}
