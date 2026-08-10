@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+q_table.json
+test_q_table_temp.json
+test_q_table_robot_temp.json
