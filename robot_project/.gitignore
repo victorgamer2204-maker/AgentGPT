@@ -1,0 +1,11 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações e Banco de Dados de Aprendizado por Reforço (RL)
+q_table.json
+
+# Outros arquivos temporários ou de log
+*.log
+.DS_Store
