@@ -1,6 +1,6 @@
 import clsx from "clsx";
 import { useTranslation } from "next-i18next";
-import React, { useState } from "react";
+import React, { useState, memo } from "react";
 import { FaCheck } from "react-icons/fa";
 import { FiClipboard } from "react-icons/fi";
 
@@ -18,7 +18,7 @@ import {
 import Button from "../../ui/button";
 import { getMessageContainerStyle, getTaskStatusIcon } from "../utils/helpers";
 
-const ChatMessage = ({ message }: { message: Message }) => {
+const ChatMessageComponent = ({ message }: { message: Message }) => {
   const [t] = useTranslation();
   const [isCopied, setIsCopied] = useState(false);
 
@@ -105,4 +105,5 @@ const getMessagePrefix = (message: Message) => {
   }
   return "";
 };
+const ChatMessage = memo(ChatMessageComponent);
 export { ChatMessage };
