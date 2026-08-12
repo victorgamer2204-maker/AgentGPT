@@ -1,0 +1,11 @@
+# Compiler caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Runtime generated Q-learning states
+q_table.json
+
+# Local configurations / logs
+*.log
