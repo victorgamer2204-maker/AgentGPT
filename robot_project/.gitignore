@@ -1,0 +1,12 @@
+# Ignore Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore reinforcement learning Q-tables
+q_table.json
+
+# Ignore system files
+.DS_Store
+Thumbs.db
