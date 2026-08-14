@@ -1,0 +1,13 @@
+# Ignore Python compiled bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore runtime-generated Q-tables
+q_table.json
+
+# Compiler cache or system files
+.DS_Store
+.cache/
+.pytest_cache/
