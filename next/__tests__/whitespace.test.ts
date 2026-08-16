@@ -1,16 +1,31 @@
 import { isEmptyOrBlank } from "../src/utils/whitespace";
 
-describe("WhiteSpace and empty string should return true", () => {
+describe("isEmptyOrBlank", () => {
   test("Empty string should return true", () => {
-    const emptyString = "";
-    expect(isEmptyOrBlank(emptyString)).toEqual(true);
-  })
+    expect(isEmptyOrBlank("")).toEqual(true);
+  });
+
   test("WhiteSpace string should return true", () => {
-    const whiteSpaceString = "    ";
-    expect(isEmptyOrBlank(whiteSpaceString)).toEqual(true);
-  })
+    expect(isEmptyOrBlank("    ")).toEqual(true);
+  });
+
   test("NewLine should return true", () => {
-    const newLineString = "\n\n";
-    expect(isEmptyOrBlank(newLineString)).toEqual(true);
-  })
-})
+    expect(isEmptyOrBlank("\n\n")).toEqual(true);
+  });
+
+  test("Tab and mixed whitespace characters should return true", () => {
+    expect(isEmptyOrBlank("\t \r \n \f")).toEqual(true);
+  });
+
+  test("Unicode whitespace characters should return true", () => {
+    expect(isEmptyOrBlank("\u3000\u2000\u2001")).toEqual(true);
+  });
+
+  test("String with actual text should return false", () => {
+    expect(isEmptyOrBlank("hello")).toEqual(false);
+  });
+
+  test("String with text surrounded by whitespace should return false", () => {
+    expect(isEmptyOrBlank("  hello  ")).toEqual(false);
+  });
+});
