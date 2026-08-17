@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Robot Persistent Data
+q_table.json
+memory.json
+
+# Temporary / logs
+*.log
