@@ -1,0 +1,12 @@
+# Arquivos de cache e compilação Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Memória persistente do Q-Learning gerada em tempo de execução
+q_table.json
+
+# Ambientes virtuais
+.venv/
+venv/
+ENV/

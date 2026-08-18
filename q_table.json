@@ -1,0 +1,20 @@
+{
+  "dist:FAR|obj:NONE|hold:False": {
+    "WALK_FORWARD": 0.0,
+    "TURN_LEFT": -0.010000000000000002,
+    "TURN_RIGHT": 0.0,
+    "LOOK_AROUND": 0.0,
+    "GRAB_OBJECT": 0.09000000000000001,
+    "RELEASE_OBJECT": 0.0,
+    "STOP": 0.0
+  },
+  "dist:FAR|obj:NONE|hold:True": {
+    "WALK_FORWARD": 0.0,
+    "TURN_LEFT": 0.0,
+    "TURN_RIGHT": 0.0,
+    "LOOK_AROUND": 0.0,
+    "GRAB_OBJECT": 0.0,
+    "RELEASE_OBJECT": 0.0,
+    "STOP": 0.0
+  }
+}
