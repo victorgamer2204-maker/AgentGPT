@@ -1,0 +1,11 @@
+{
+  "('CLEAR', True)": {
+    "FORWARD": 0.2,
+    "BACKWARD": 0.0,
+    "LEFT": 0.0,
+    "RIGHT": 0.0,
+    "STOP": 0.0,
+    "GRAB": 0.0,
+    "LOOK_AROUND": 0.0
+  }
+}
