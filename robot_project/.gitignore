@@ -1,0 +1,5 @@
+# Ignores para o projeto do robô humanoide
+__pycache__/
+*.pyc
+q_table.json
+*.log
