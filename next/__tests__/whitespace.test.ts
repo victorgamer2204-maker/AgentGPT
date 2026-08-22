@@ -4,13 +4,19 @@ describe("WhiteSpace and empty string should return true", () => {
   test("Empty string should return true", () => {
     const emptyString = "";
     expect(isEmptyOrBlank(emptyString)).toEqual(true);
-  })
+  });
   test("WhiteSpace string should return true", () => {
     const whiteSpaceString = "    ";
     expect(isEmptyOrBlank(whiteSpaceString)).toEqual(true);
-  })
+  });
   test("NewLine should return true", () => {
     const newLineString = "\n\n";
     expect(isEmptyOrBlank(newLineString)).toEqual(true);
-  })
-})
+  });
+  test("Non-empty text string should return false", () => {
+    expect(isEmptyOrBlank("hello")).toEqual(false);
+  });
+  test("Text string with surrounding whitespace should return false", () => {
+    expect(isEmptyOrBlank("  hello  ")).toEqual(false);
+  });
+});
