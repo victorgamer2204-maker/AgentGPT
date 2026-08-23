@@ -1,0 +1,11 @@
+# Python cache e arquivos temporários
+__pycache__/
+*.py[cod]
+
+# Arquivos de Reinforcement Learning (Q-Table)
+q_table.json
+
+# Logs e builds
+*.log
+.vscode/
+.idea/

@@ -1,0 +1,18 @@
+{
+  "MEDIUM_NO_TARGET": {
+    "WALK": 0.0,
+    "AVOID_LEFT": 0.2,
+    "AVOID_RIGHT": 0.0,
+    "LOOK_AROUND": 0.0,
+    "PICK": 0.0,
+    "IDLE": 0.0
+  },
+  "MEDIUM_TARGET_VISIBLE": {
+    "WALK": 0.0,
+    "AVOID_LEFT": 0.0,
+    "AVOID_RIGHT": 0.0,
+    "LOOK_AROUND": 0.0,
+    "PICK": 0.0,
+    "IDLE": 0.0
+  }
+}
