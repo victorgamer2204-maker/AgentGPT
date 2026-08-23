@@ -18,6 +18,15 @@ import {
 import Button from "../../ui/button";
 import { getMessageContainerStyle, getTaskStatusIcon } from "../utils/helpers";
 
+/**
+ * ChatMessage displays a single agent message or goal.
+ *
+ * Performance Optimization:
+ * Memoized with React.memo (`MemoizedChatMessage`) to prevent unnecessary re-renders
+ * of existing chat messages as new messages arrive in the streaming agent chat list.
+ * This avoids expensive re-parsing/re-rendering of Markdown content and syntax highlighting
+ * in long conversation histories (improving rendering updates from O(N) to O(1) per message).
+ */
 const ChatMessage = ({ message }: { message: Message }) => {
   const [t] = useTranslation();
   const [isCopied, setIsCopied] = useState(false);
@@ -105,4 +114,8 @@ const getMessagePrefix = (message: Message) => {
   }
   return "";
 };
-export { ChatMessage };
+
+const MemoizedChatMessage = React.memo(ChatMessage);
+MemoizedChatMessage.displayName = "ChatMessage";
+
+export { MemoizedChatMessage as ChatMessage };
