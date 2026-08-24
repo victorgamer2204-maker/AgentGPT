@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Persistent local memory (Q-Table)
+q_table.json
+
+# Environments and IDE
+.env
+.venv/
+venv/
+ENV/
+.idea/
+.vscode/
