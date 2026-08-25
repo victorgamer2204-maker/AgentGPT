@@ -1,0 +1,17 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime Q-learning data & persistent memory
+q_table.json
+memory.json
+
+# Arduino build artifacts
+*.hex
+*.elf
+build/
+
+# Logs & temp files
+*.log
+.DS_Store
