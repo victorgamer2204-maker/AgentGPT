@@ -1,0 +1,11 @@
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Memoria Persistente de Aprendizado Q-Table gerada em tempo de execucao
+q_table.json
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
