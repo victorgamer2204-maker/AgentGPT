@@ -1,0 +1,3 @@
+## 2025-02-17 - RegExp Caching & Fast-Path Character Check for Whitespace Validation
+**Learning:** Re-instantiating `RegExp` objects inside hot utility functions creates unnecessary object allocations and CPU overhead on every invocation. Combining static RegExp instantiation with a fast-path character code check (`charCodeAt(0)`) bypasses regex evaluation entirely for standard printable non-whitespace ASCII characters.
+**Action:** When working on string processing or validation utilities called on high-frequency paths (like user inputs or state validations), hoist `RegExp` definitions out of function scopes and inspect string prefixes via fast-path checks before executing regex matching.
