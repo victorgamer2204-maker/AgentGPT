@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Q-Learning Persistent storage
+q_table.json
+
+# Logs & temp files
+*.log
