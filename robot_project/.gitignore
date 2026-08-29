@@ -1,0 +1,5 @@
+# Arquivos gerados durante a execução do robô
+q_table.json
+*.json.tmp
+__pycache__/
+*.pyc
