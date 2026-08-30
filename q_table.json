@@ -1,0 +1,22 @@
+{
+  "CLEAR_NO_TARGET": {
+    "forward": 0.2,
+    "turn_left": 0.0,
+    "turn_right": 0.0,
+    "grab": 1.9602,
+    "look_left": 0.0,
+    "look_right": 0.0,
+    "look_center": 0.0,
+    "stop": 0.0
+  },
+  "CLEAR_TARGET_CENTER": {
+    "forward": 0.0,
+    "turn_left": 0.0,
+    "turn_right": 0.18000000000000002,
+    "grab": 0.0,
+    "look_left": 0.0,
+    "look_right": 0.0,
+    "look_center": 0.0,
+    "stop": 0.0
+  }
+}

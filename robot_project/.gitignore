@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Robot RL Persistent Data
+q_table.json
+
+# Arduino / IDE cache
+.build/
+build/
+*.hex
+*.elf
