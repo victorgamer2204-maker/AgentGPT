@@ -12,7 +12,9 @@ interface MarkdownRendererProps {
   className?: string;
 }
 
-const MarkdownRenderer = ({ children, className }: MarkdownRendererProps) => {
+// ⚡ Bolt Optimization: Memoize MarkdownRenderer with React.memo to prevent expensive AST parsing
+// and syntax highlighting on every parent re-render when children markdown text is unchanged.
+const MarkdownRendererComponent = ({ children, className }: MarkdownRendererProps) => {
   return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
@@ -142,4 +144,5 @@ const extractTextFromNode = (node: React.ReactNode): string => {
   return "";
 };
 
+const MarkdownRenderer = React.memo(MarkdownRendererComponent);
 export default MarkdownRenderer;
