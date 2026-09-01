@@ -18,7 +18,9 @@ import {
 import Button from "../../ui/button";
 import { getMessageContainerStyle, getTaskStatusIcon } from "../utils/helpers";
 
-const ChatMessage = ({ message }: { message: Message }) => {
+// ⚡ Bolt Optimization: Memoize ChatMessage with React.memo to prevent expensive re-renders
+// of all previous messages in the chat list when parent component updates state (e.g., typing in chat input).
+const ChatMessageComponent = ({ message }: { message: Message }) => {
   const [t] = useTranslation();
   const [isCopied, setIsCopied] = useState(false);
 
@@ -105,4 +107,5 @@ const getMessagePrefix = (message: Message) => {
   }
   return "";
 };
+const ChatMessage = React.memo(ChatMessageComponent);
 export { ChatMessage };
