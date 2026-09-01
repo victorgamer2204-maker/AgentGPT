@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Reinforcement learning persistent state
+q_table.json
+
+# Environment variables / API keys
+.env
+
+# Arduino build artifacts
+*.hex
+*.elf
