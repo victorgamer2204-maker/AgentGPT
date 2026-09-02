@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+q_table.json
+test_q_table.json
