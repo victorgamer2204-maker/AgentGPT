@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Runtime persistence (reinforcement learning state)
+q_table.json
+
+# Compiler / IDE files
+*.ino.hex
+*.ino.elf
+.vscode/
+.idea/
