@@ -1,0 +1,3 @@
+## 2025-05-18 - Hoisting RegExp and Fast-Path Character Checking in Hot String Utilities
+**Learning:** Instantiating `RegExp` objects inside frequently-called functions creates unnecessary memory allocation and CPU overhead. Hoisting `RegExp` literals to module scope avoids re-compilation, while fast-path character code checks (`value.charCodeAt(0)`) can short-circuit regex evaluation entirely for common non-whitespace ASCII strings.
+**Action:** Always check string utility functions for dynamically constructed or unhoisted regular expressions and add cheap character-code fast paths where applicable.
