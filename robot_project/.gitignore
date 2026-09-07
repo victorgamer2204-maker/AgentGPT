@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Reinforcement learning state & Q-table memory persistence
+q_table.json
+memory.json
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
