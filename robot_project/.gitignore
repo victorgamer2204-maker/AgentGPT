@@ -1,0 +1,12 @@
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Dados de memória persistente e aprendizado por reforço
+q_table.json
+memory.json
+
+# Arquivos de ambiente e chaves de API
+.env
