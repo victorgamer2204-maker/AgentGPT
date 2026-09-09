@@ -1,0 +1,7 @@
+# Arquivos gerados pelo aprendizado por reforço e memória persistente
+q_table.json
+memory.json
+
+# Python cache
+__pycache__/
+*.pyc
