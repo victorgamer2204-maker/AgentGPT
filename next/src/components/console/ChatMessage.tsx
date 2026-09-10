@@ -18,7 +18,9 @@ import {
 import Button from "../../ui/button";
 import { getMessageContainerStyle, getTaskStatusIcon } from "../utils/helpers";
 
-const ChatMessage = ({ message }: { message: Message }) => {
+// Memoize ChatMessage to prevent unnecessary re-renders of all existing messages
+// when new messages are added or streaming updates occur in ChatWindow.
+const ChatMessage = React.memo(({ message }: { message: Message }) => {
   const [t] = useTranslation();
   const [isCopied, setIsCopied] = useState(false);
 
@@ -80,7 +82,9 @@ const ChatMessage = ({ message }: { message: Message }) => {
       )}
     </div>
   );
-};
+});
+
+ChatMessage.displayName = "ChatMessage";
 
 const FAQ = () => {
   return (
@@ -105,4 +109,5 @@ const getMessagePrefix = (message: Message) => {
   }
   return "";
 };
+
 export { ChatMessage };
