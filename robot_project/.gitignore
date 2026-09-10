@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+q_table.json
+*.so
+.pytest_cache/
